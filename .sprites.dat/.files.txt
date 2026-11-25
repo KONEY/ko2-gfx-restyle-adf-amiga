@@ -8,9 +8,9 @@ style1a.iff
 style1b.iff
 # KO2_b
 style2a.iff
-# VSTRIP_a
+# ARSENAL_a
 style2b.iff
-# VSTRIP_b
+# ARSENAL_b
 #
 style3a.iff
 # style4_2a
@@ -28,11 +28,12 @@ style5a.iff
 style5b.iff
 # DIAGLINE_b
 style6a.iff
-# STANDARD_CV_a,BLUE
+# FW7+HSTRIP_a
 style6b.iff
-# STANDARD_CV_b,BLUE
+# FW7+HSTRIP_b
 #
 keeper.iff
-# KO1_KEEPER_GREEN
+# KO2_KEEPER_GRAY
 ball.iff
+# KO2_BALL_SHADED
 # KO1+2_BALL

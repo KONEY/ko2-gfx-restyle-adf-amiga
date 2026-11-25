@@ -34,10 +34,9 @@ kit2.bl1
 kit2b.bl1
 # VSTRIP_b
 kit4.bl1
-# kit4_2_a
-# KO24+STNDCV_v2_a
+# ARSENAL_a
 kit4b.bl1
-# KO23+KO24_b
+# ARSENAL_b
 kit3.bl1
 # STANDARD_CV_a
 kit3b.bl1
@@ -47,9 +46,9 @@ kit5.bl1
 kit5b.bl1
 # DIAGLINE_b
 kit6.bl1
-# STANDARD_CV_BLUE_a
+# FW7+HSTRIP_a
 kit6b.bl1
-# STANDARD_CV_BLUE_b
+# FW7+HSTRIP_b
 ko1.men
 ko10.men
 ko11.men
@@ -87,9 +86,9 @@ skit2.bl1
 skit2b.bl1
 # s_VSTRIP_b
 skit3.bl1
-# s_KO24+STNDCV_v2_a
+# s_ARSENAL_a
 skit3b.bl1
-# s_KO24+STNDCV_v2_b
+# s_ARSENAL_b
 skit4.bl1
 # s_STANDARD_CV_a
 skit4b.bl1
@@ -99,9 +98,9 @@ skit5.bl1
 skit5b.bl1
 # s_DIAGLINE_b
 skit6.bl1
-# s_STANDARD_CV_a
+# s_FW7+HSTRIP_a
 skit6b.bl1
-# s_STANDARD_CV_b
+# s_FW7+HSTRIP_b
 wcup.bl1
 wcup1.men
 wcup2.men
