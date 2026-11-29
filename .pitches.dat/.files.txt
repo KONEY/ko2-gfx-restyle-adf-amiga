@@ -11,9 +11,9 @@ fbgraph4.nor
 # OSLO26_PM1
 #
 pdat.wet
-# LOW_MAINT_v3
+# LOW_MAINT
 fbgraph4.wet
-# LOW_MAINT_v3
+# LOW_MAINT
 #
 pdat.sog
 # PITCH18DD4
@@ -30,10 +30,10 @@ fbgraph4.art
 PDAT.NON
 # PITCH13_2
 FBGRAPH4.NON
-# PITCH13_4
+# PITCH13_3
 #
+PDAT.MUD
 # PITCH_22
-# MUD
 FBGRAPH4.MUD
 # PITCH_22_FILL_PM2
 #

@@ -7,10 +7,11 @@ style1a.iff
 # KO2_a
 style1b.iff
 # KO2_b
+#
 style2a.iff
-# ARSENAL_a
+# VSTRIP_a
 style2b.iff
-# ARSENAL_b
+# VSTRIP_b
 #
 style3a.iff
 # style4_2a
@@ -33,7 +34,7 @@ style6b.iff
 # FW7+HSTRIP_b
 #
 keeper.iff
-# KO2_KEEPER_GRAY
+# KO1_KEEPER
 ball.iff
 # KO2_BALL_SHADED
 # KO1+2_BALL
