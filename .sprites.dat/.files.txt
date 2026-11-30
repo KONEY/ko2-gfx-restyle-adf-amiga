@@ -14,27 +14,29 @@ style2b.iff
 # VSTRIP_b
 #
 style3a.iff
+# ARSENAL_a
 # style4_2a
-# KO24+STNDCV_v2_a
 style3b.iff
+# ARSENAL_b
 # style4_2b
-# KO24+STNDCV_v2_b
 #
 style4a.iff
 # STANDARD_CV_a
 style4b.iff
 # STANDARD_CV_b
+#
 style5a.iff
 # DIAGLINE_a
 style5b.iff
 # DIAGLINE_b
+#
 style6a.iff
 # FW7+HSTRIP_a
 style6b.iff
 # FW7+HSTRIP_b
 #
 keeper.iff
-# KO1_KEEPER
+# KO1_KEEPER_GREEN
 ball.iff
 # KO2_BALL_SHADED
 # KO1+2_BALL
