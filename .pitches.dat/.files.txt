@@ -16,9 +16,9 @@ fbgraph4.wet
 # LOW_MAINT
 #
 pdat.sog
-# PITCH18DD4
+# V_Stripes_V3
 fbgraph4.sog
-# PITCH18DD4
+# V_Stripes_V4
 #
 pdat.art
 # DRIED
@@ -28,9 +28,9 @@ fbgraph4.art
 ## FINAL WHISTLE PITCHES ##
 #
 PDAT.NON
-# PITCH13_2
+# 3D_FINAL
 FBGRAPH4.NON
-# PITCH13_3
+# 3D_FINAL
 #
 PDAT.MUD
 # PITCH_22

@@ -42,9 +42,9 @@ kit3.bl1
 kit3b.bl1
 # STANDARD_CV_b
 kit5.bl1
-# DIAGLINE_a
+# NORWAY_a
 kit5b.bl1
-# DIAGLINE_b
+# NORWAY_b
 kit6.bl1
 # FW7+HSTRIP_a
 kit6b.bl1
@@ -87,16 +87,18 @@ skit2b.bl1
 # s_VSTRIP_b
 skit3.bl1
 # s_ARSENAL_a
+# s_kit4_2_a
 skit3b.bl1
 # s_ARSENAL_b
+# s_kit4_2_a
 skit4.bl1
 # s_STANDARD_CV_a
 skit4b.bl1
 # s_STANDARD_CV_b
 skit5.bl1
-# s_DIAGLINE_a
+# s_NORWAY_a
 skit5b.bl1
-# s_DIAGLINE_b
+# s_NORWAY_b
 skit6.bl1
 # s_FW7+HSTRIP_a
 skit6b.bl1

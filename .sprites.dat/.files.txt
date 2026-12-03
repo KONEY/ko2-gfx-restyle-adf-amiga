@@ -9,16 +9,14 @@ style1b.iff
 # KO2_b
 #
 style2a.iff
-# VSTRIP_a
+# CAMEROON_a
 style2b.iff
-# VSTRIP_b
+# CAMEROON_b
 #
 style3a.iff
 # ARSENAL_a
-# style4_2a
 style3b.iff
 # ARSENAL_b
-# style4_2b
 #
 style4a.iff
 # STANDARD_CV_a
@@ -26,9 +24,9 @@ style4b.iff
 # STANDARD_CV_b
 #
 style5a.iff
-# DIAGLINE_a
+# NORWAY3_a
 style5b.iff
-# DIAGLINE_b
+# NORWAY3_b
 #
 style6a.iff
 # FW7+HSTRIP_a
