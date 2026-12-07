@@ -30,9 +30,9 @@ kit1.bl1
 kit1b.bl1
 # KO1_b
 kit2.bl1
-# VSTRIP_a
+# CAMEROON_a
 kit2b.bl1
-# VSTRIP_b
+# CAMEROON_b
 kit4.bl1
 # ARSENAL_a
 kit4b.bl1
@@ -82,9 +82,9 @@ skit1.bl1
 skit1b.bl1
 # s_KO1_b
 skit2.bl1
-# s_VSTRIP_a
+# s_CAMEROON_a
 skit2b.bl1
-# s_VSTRIP_b
+# s_CAMEROON_b
 skit3.bl1
 # s_ARSENAL_a
 # s_kit4_2_a

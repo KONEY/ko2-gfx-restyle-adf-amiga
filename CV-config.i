@@ -20,8 +20,8 @@ GfxCfgTitle:		DC.B	"GFX ReFIX v2.2a",0,0	; 17xb
 GfxCfgNameNor:		DC.B	"OSLO'26",0,0		; 9xB
 GfxCfgNameWet:		DC.B	"WORNOUT",0,0
 GfxCfgNameSog:		DC.B	"V-STRIP",0,0
-GfxCfgNameArt:		DC.B	"DRIED",0,0,0,0
-GfxCfgNameNon:		DC.B	"TIDY",0,0,0,0,0
+GfxCfgNameArt:		DC.B	"TIDY",0,0,0,0,0
+GfxCfgNameNon:		DC.B	"PITCH13",0,0
 GfxCfgNameMud:		DC.B	"SQUARES",0,0
 GfxCfgNameWem:		DC.B	"MUDDY",0,0,0,0
 GfxCfgNameSno:		DC.B	"BRIGHT",0,0,0

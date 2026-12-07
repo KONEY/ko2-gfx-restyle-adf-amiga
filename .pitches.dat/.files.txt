@@ -21,16 +21,16 @@ fbgraph4.sog
 # V_Stripes_V4
 #
 pdat.art
-# DRIED
+# 3D_FINAL
 fbgraph4.art
-# DRIED
+# 3D_FINAL
 #
 ## FINAL WHISTLE PITCHES ##
 #
 PDAT.NON
-# 3D_FINAL
+# PITCH13_2
 FBGRAPH4.NON
-# 3D_FINAL
+# PITCH13_3
 #
 PDAT.MUD
 # PITCH_22
