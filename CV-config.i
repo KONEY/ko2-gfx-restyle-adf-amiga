@@ -10,7 +10,7 @@ GfxCfgbDefaultColour1A:	DC.B	$C	; Team A default colour 1
 GfxCfgbDefaultColour2A:	DC.B	$4	; Team A default colour 2
 GfxCfgbDefaultKitB:		DC.B	$3	; TEAM B DEFAULT KIT
 GfxCfgbDefaultColour1B:	DC.B	$0	; Team B default colour 1
-GfxCfgbDefaultColour2B:	DC.B	$4	; Team B default colour 2
+GfxCfgbDefaultColour2B:	DC.B	$C	; Team B default colour 2
 
 GfxCfgPalette:		DC.W $001A,$001F,$006E,$00EF,$0FFF,$0CCD,$0A40,$0222	; $0765
 			DC.W $0700,$0A00,$0E00,$0F60,$0FF0,$0F8F,$0F0A,$0906
