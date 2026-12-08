@@ -11,9 +11,9 @@ fbgraph4.nor
 # OSLO26_PM1
 #
 pdat.wet
-# LOW_MAINT
+# WORNOUT
 fbgraph4.wet
-# LOW_MAINT
+# WORNOUT
 #
 pdat.sog
 # V_Stripes_V3
