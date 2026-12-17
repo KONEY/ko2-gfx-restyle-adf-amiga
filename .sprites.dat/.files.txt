@@ -14,9 +14,9 @@ style2b.iff
 # CAMEROON_b
 #
 style3a.iff
-# COOLDESIGN_a
+# COOLDESIGNv2_a
 style3b.iff
-# ARSENAL_b
+# COOLDESIGN_b
 #
 style4a.iff
 # STANDARD_CV_a

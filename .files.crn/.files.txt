@@ -36,7 +36,7 @@ kit2b.bl1
 kit4.bl1
 # COOLDESIGN_a
 kit4b.bl1
-# ARSENAL_b
+# COOLDESIGN_b
 kit3.bl1
 # STANDARD_CV_a
 kit3b.bl1
@@ -86,10 +86,10 @@ skit2.bl1
 skit2b.bl1
 # s_CAMEROON_b
 skit3.bl1
-# s_ARSENAL_a
+# s_COOLDESIGN_a
 # s_kit4_2_a
 skit3b.bl1
-# s_ARSENAL_b
+# s_COOLDESIGN_b
 # s_kit4_2_a
 skit4.bl1
 # s_STANDARD_CV_a
