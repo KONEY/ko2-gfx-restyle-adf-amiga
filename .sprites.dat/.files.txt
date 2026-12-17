@@ -14,7 +14,7 @@ style2b.iff
 # CAMEROON_b
 #
 style3a.iff
-# ARSENAL_a
+# COOLDESIGN_a
 style3b.iff
 # ARSENAL_b
 #

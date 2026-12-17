@@ -34,7 +34,7 @@ kit2.bl1
 kit2b.bl1
 # CAMEROON_b
 kit4.bl1
-# ARSENAL_a
+# COOLDESIGN_a
 kit4b.bl1
 # ARSENAL_b
 kit3.bl1
