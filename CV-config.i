@@ -17,7 +17,7 @@ GfxCfgPalette:		DC.W $001A,$001F,$006E,$00EF,$0FFF,$0CCD,$0765,$0222
 			DC.W $0700,$0A00,$0E00,$0F60,$0FF0,$0F8F,$0F0A,$0906
 			DC.W $060B,$0040,$00C0,$00F0		; Kit colours. 20xW
 
-GfxCfgTitle:		DC.B	"-GFX ReFIX v1.1-",0	; 17xb
+GfxCfgTitle:		DC.B	"- GFX ReFIX v1 -",0	; 17xb
 GfxCfgNameNor:		DC.B	"CV v1",0,0,0,0		; 9xB
 GfxCfgNameWet:		DC.B	"H-STRIP",0,0
 GfxCfgNameSog:		DC.B	"SOGGY+",0,0,0
