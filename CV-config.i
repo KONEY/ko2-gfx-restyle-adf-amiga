@@ -22,6 +22,6 @@ GfxCfgNameWet:		DC.B	"WORNOUT",0,0
 GfxCfgNameSog:		DC.B	"V-STRIP",0,0
 GfxCfgNameArt:		DC.B	"TIDY",0,0,0,0,0
 GfxCfgNameNon:		DC.B	"PITCH13",0,0
-GfxCfgNameMud:		DC.B	"SQUARES",0,0
+GfxCfgNameMud:		DC.B	"H-STRIP",0,0
 GfxCfgNameWem:		DC.B	"MUDDY",0,0,0,0
-GfxCfgNameSno:		DC.B	"BRIGHT",0,0,0
+GfxCfgNameSno:		DC.B	"CV v1",0,0,0,0
