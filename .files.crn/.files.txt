@@ -26,17 +26,17 @@ int7.sqd
 int8.sqd
 intern.sqd
 kit1.bl1
-# KO1_a
-kit1b.bl1
-# KO1_b
-kit2.bl1
 # CAMEROON_a
-kit2b.bl1
+kit1b.bl1
 # CAMEROON_b
-kit4.bl1
+kit2.bl1
 # COOLDESIGN_a
-kit4b.bl1
+kit2b.bl1
 # COOLDESIGN_b
+kit4.bl1
+# COOLDESIGN_neg_a
+kit4b.bl1
+# COOLDESIGN_neg_b
 kit3.bl1
 # STANDARD_CV_a
 kit3b.bl1
@@ -78,19 +78,17 @@ logo.bl1
 # KO2_logo
 scr13.men
 skit1.bl1
-# s_KO1_a
-skit1b.bl1
-# s_KO1_b
-skit2.bl1
 # s_CAMEROON_a
-skit2b.bl1
+skit1b.bl1
 # s_CAMEROON_b
-skit3.bl1
+skit2.bl1
 # s_COOLDESIGN_a
-# s_kit4_2_a
-skit3b.bl1
+skit2b.bl1
 # s_COOLDESIGN_b
-# s_kit4_2_a
+skit3.bl1
+# s_COOLDESIGN_neg_a
+skit3b.bl1
+# s_COOLDESIGN_neg_b
 skit4.bl1
 # s_STANDARD_CV_a
 skit4b.bl1

@@ -4,19 +4,19 @@
 # Write back to single file using writefiles.
 #
 style1a.iff
-# KO2_a
-style1b.iff
-# KO2_b
-#
-style2a.iff
 # CAMEROON_a
-style2b.iff
+style1b.iff
 # CAMEROON_b
 #
-style3a.iff
-# COOLDESIGNv2_a
-style3b.iff
+style2a.iff
+# COOLDESIGN_a
+style2b.iff
 # COOLDESIGN_b
+#
+style3a.iff
+# COOLDESIGN_neg_a
+style3b.iff
+# COOLDESIGN_neg_b
 #
 style4a.iff
 # STANDARD_CV_a
