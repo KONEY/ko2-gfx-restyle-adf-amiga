@@ -16,3 +16,4 @@ sprites.dat
 title
 # SPLASH_NEW
 README.md
+kits.dat

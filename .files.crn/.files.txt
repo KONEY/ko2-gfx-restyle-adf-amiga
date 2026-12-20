@@ -27,28 +27,17 @@ int8.sqd
 intern.sqd
 kit1.bl1
 # KO1_a
-kit1b.bl1
-# KO1_b
+xkit.bin
 kit2.bl1
 # JUVE_a
-kit2b.bl1
-# JUVE_b
 kit4.bl1
 # KO24+FW7_a
-kit4b.bl1
-# KO24+FW7_b
 kit3.bl1
 # STANDARD_CV_a
-kit3b.bl1
-# STANDARD_CV_b
 kit5.bl1
 # DIAG+FW7_a
-kit5b.bl1
-# DIAG+FW7_b
 kit6.bl1
 # VSTRIP_3cols_a
-kit6b.bl1
-# VSTRIP_3cols_b
 ko1.men
 ko10.men
 ko11.men
