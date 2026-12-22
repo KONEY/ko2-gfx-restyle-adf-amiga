@@ -4,9 +4,9 @@
 # Write back to single file using writefiles.
 #
 style1a.iff
-# KO1_a
+# KO1_neg_a
 style1b.iff
-# KO1_b
+# KO1_neg_b
 style2a.iff
 # JUVE_a
 style2b.iff
@@ -30,4 +30,4 @@ style6b.iff
 keeper.iff
 # KO1_KEEPER_GREEN
 ball.iff
-# KO1+2_BALL
+# KO2_BALL_SHADED

@@ -26,7 +26,7 @@ int7.sqd
 int8.sqd
 intern.sqd
 kit1.bl1
-# KO1_a
+# KO1_neg_a
 xkit.bin
 kit2.bl1
 # JUVE_a
@@ -67,9 +67,9 @@ logo.bl1
 # KO2_logo
 scr13.men
 skit1.bl1
-# s_KO1_a
+# s_KO1_neg_a
 skit1b.bl1
-# s_KO1_b
+# s_KO1_neg_b
 skit2.bl1
 # s_JUVE_a
 skit2b.bl1

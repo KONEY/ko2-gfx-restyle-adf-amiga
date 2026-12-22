@@ -14,6 +14,6 @@ pitches.dat
 sounds
 sprites.dat
 title
-# SPLASH_NEW
+# SPLASH_NEW_v0
 README.md
 kits.dat
