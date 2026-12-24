@@ -21,9 +21,9 @@ fbgraph4.sog
 # SOGGY+_v2
 #
 pdat.art
-# PMANAGER+
+# PMANAGER+_v4
 fbgraph4.art
-# PMANAGER+_v3
+# PMANAGER+_v4
 #
 ## FINAL WHISTLE PITCHES ##
 #
