@@ -25,19 +25,7 @@ int6.sqd
 int7.sqd
 int8.sqd
 intern.sqd
-kit1.bl1
-# KO1_neg_a
 xkit.bin
-kit2.bl1
-# JUVE_a
-kit4.bl1
-# KO24+FW7_a
-kit3.bl1
-# STANDARD_CV_a
-kit5.bl1
-# DIAG+FW7_a
-kit6.bl1
-# VSTRIP_3cols_a
 ko1.men
 ko10.men
 ko11.men
