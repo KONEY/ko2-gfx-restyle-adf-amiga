@@ -1,6 +1,6 @@
 ### KITS
 
-*Style 1 uses original KickOff 1 spritesheet*
+*Style 1 is the KickOff 1 kit with reversed colors*
 -----------------------------------------------------------------------------------------------------
 ![alt text](https://github.com/KONEY/ko2-gfx-restyle-v1-adf-amiga/blob/main/imgs/kit1.bl1.png?raw=true) ![alt text](https://github.com/KONEY/ko2-gfx-restyle-v1-adf-amiga/blob/main/imgs/kit1b.bl1.png?raw=true)
 

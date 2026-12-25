@@ -34,13 +34,25 @@ Visually, this sucks. Every kit involving some white makes no sense, as everythi
 Basically player reskin logic is based on reverting back to somehow colours were managed in Kick Off 1 :) 
 
 #### KITs are modified as follows. Ball gets its color form Team A secondary and keeper details from Team B secondary.
-+ KIT 1: Original Kick Off 1 KIT+ some fix
-+ KIT 2: Secondary colour forced black
-+ KIT 3: KIT 4 + forced black FW KIT 7
-+ KIT 4: Monochromatic, standard competition default kit.
-+ KIT 5: KIT 6 + Final Whistle KIT 7
-+ KIT 6: KIT 2 with reversed colors and pants color borrowed from other team's primary color.
-+ GOALKEEPERS: Kick Off 1 sprites
+There are 16 KITs now, the same for Team A and Team B. The numbers follow the KIT DESIGN screen and the diagram below: 1 to 8 in the upper row, 9 to 16 in the lower row.
+1. KICK OFF 1 REV.: Kick Off 1 KIT with reversed colors, secondary on the shirt and primary on the pants
+2. KICK OFF 2: Primary shirt, secondary collar and pants
+3. CV MONOCHROME: Standard competition default kit. Primary shirt, black pants, collar borrowed from other team's primary color
+4. CONTRAST SLEEVES: Primary shirt, black and secondary sleeves, secondary pants
+5. SASH + SLEEVES: Primary shirt, secondary sash and sleeves, black pants
+6. STRIPES + 3RD COLOUR: Vertical stripes in both colors, collar and pants borrowed from other team's primary color
+7. STRIPES: Vertical stripes in both colors, black pants
+8. HOOPS + SLEEVES 1: Black and primary hoops, secondary sleeves, primary pants
+9. SASH: Primary shirt, secondary sash and pants
+10. SLEEVES + PANELS: Primary shirt, black and secondary sleeves, black pants with secondary panels
+11. SASH + SLEEVES REV.: Secondary shirt, primary sash and sleeves, black pants with primary panels
+12. NORWAY: Primary sleeves and pants, stripes in secondary and other team's primary color
+13. HOOPS + SLEEVES 2: Black and primary hoops, sleeves in both colors, primary pants
+14. SOCKS+SHORTS 3RD COL.: Primary shirt, secondary socks, collar and pants borrowed from other team's primary color
+15. STRIPES MONOCHROME: Black and primary vertical stripes, primary pants
+16. HALF SHIRT: One half secondary and one half black, primary sleeves and pants
+
+GOALKEEPERS: Kick Off 1 sprites with a chequered shirt
 
 However these descriptions should not be taken as absolute because a lot of "creativity" was added to designs. Some kit may have a few differcences between Team A and B. Use the following diagram as a reference.
 
