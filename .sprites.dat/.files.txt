@@ -28,6 +28,6 @@ style6a.iff
 style6b.iff
 # VSTRIP_3cols_b
 keeper.iff
-# KO1_KEEPER_GREEN
+# KO1_KEEPER_DITHER
 ball.iff
 # KO2_BALL_SHADED
