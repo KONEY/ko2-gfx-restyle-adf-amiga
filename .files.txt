@@ -14,6 +14,6 @@ pitches.dat
 sounds
 sprites.dat
 title
-# SPLASH_EHB2
+# SPLASH_H_SANCHEZ_HAM
 README.md
 kits.dat
