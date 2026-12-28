@@ -60,4 +60,4 @@
 ![alt text](https://github.com/KONEY/ko2-gfx-restyle-v1-adf-amiga/blob/main/imgs/FBGRAPH4.WEM.png?raw=true) ![alt text](https://github.com/KONEY/ko2-gfx-restyle-v1-adf-amiga/blob/main/imgs/FBGRAPH4.SNO.png?raw=true)
 
 #### SPLASH SCREEN
-![alt text](https://github.com/KONEY/ko2-gfx-restyle-v1-adf-amiga/blob/main/imgs/title.png?raw=true)
+![alt text](https://github.com/KONEY/ko2-gfx-restyle-v1-adf-amiga/blob/main/imgs/ANCO_BILLBOARD_MOCKUP_BIG_x2-amiga.png?raw=true)

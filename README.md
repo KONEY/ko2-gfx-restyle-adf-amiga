@@ -1,14 +1,64 @@
-## Amiga Kick Off 2 Graphics Restyle v1.1
-![alt text](https://github.com/KONEY/ko2-gfx-restyle-v1-adf-amiga/blob/main/imgs/splash_biglogo.png?raw=true)
-##### Based on Kick Off 2 Competition Version v1.39 by Steve Camber
+## Amiga Kick Off 2 Graphics Restyle ALL-IN-ONE
+![alt text](https://github.com/KONEY/ko2-gfx-restyle-v1-adf-amiga/blob/main/imgs/ANCO_BILLBOARD_MOCKUP_BIG_x2-amiga.png?raw=true)
+##### Based on Kick Off 2 Competition Version v1.40 by Steve Camber
 ##### https://kickoff2.com/#ko2cv
 ##### https://github.com/KONEY/ko2-gfx-restyle-v1-adf-amiga
 ##### https://ko-gathering.com/
 ##### https://koney-scanlines.tumblr.com/post/811285410600960000/kick-off-2-2026-graphic-restyle-wip-screenshots
 ---------------------------------------------
+### NEW STUFF
 
-This HACK only involves edits to graphic assets; no changes were made to the game core with small exceptions. Changes made to the program were team colours palette, default kits, default team colours, pitch names and forcing on CV option "ALL PITCHES NORMAL"
-It is BASED on but NOT SPECIFIC for CV 1.39.
+#### NEW SPLASH SCREEN
+
+Based on the original 1986 photo of [Hugo Sánchez](https://ratings.kickoff2.com/boxart.php), now in **4096 colours**.
+
+#### OTHER PITCH
+
+A new screen for loading pitches. All the pitches from v1, v2 and v3 are now on a single **Pitch Disc**.
+
+- Set PITCH to `RANDOM` in the usual OPTIONS screen to play on a random pitch from the Pitch Disc.
+- While PITCH is set to `RANDOM`, use the OTHER PITCH screen to choose which pitches to leave out of the random selection.
+- All pitches have been reworked and fixed.
+- The **goal nets** look better, with fixes to their shape and colour.
+
+> A World Cup Pitch Disc, with pitches from the World Cups, will probably follow.
+
+#### KIT DESIGN
+
+A new kit design screen. The **Program Disc** now holds all the kits from v1, v2 and v3, plus an extra one.
+
+##### Kits
+
+- All kits have been cleaned up, removing stray pixels and small errors.
+- Goalkeepers now use Team B's secondary colour and Team A's primary colour.
+- The Synturf pitch no longer needs a special kit with blue shadows: the shadow colour is now taken from the current pitch palette.
+
+##### Previews
+
+- The kit preview now shows the correct ball colour for both teams.
+- Kits that borrow a colour from the other team are now previewed correctly.
+
+##### Ball and scanner
+
+- A new `BALL` button switches between four ball designs: KO1, KO2 and two mixed versions.
+- The scanner has been improved and shows the correct ball colour again.
+
+#### STEREO MODE
+
+Team A is on the **left**, Team B is on the **right**.
+
+- **Ball:** when a player touches the ball, the sound comes from the left for Team A and from the right for Team B.
+- **Goal:** when a team scores, the cheer comes from that team's side.
+- **Own goal:** you hear a disappointed crowd on the side of the team that scored it.
+- **Corners and free kicks:** the chants come from the side of the team taking the kick.
+- **Penalty:** there is a new chant, also from the side of the team taking the kick.
+- **Throw-in:** the whistle comes from the side where the ball went out.
+
+---------------------------------------------
+
+This HACK started with edits to graphic assets only. The ALL-IN-ONE version also changes the game code: the OTHER PITCH and KIT DESIGN screens, RANDOM pitch, STEREO MODE, the scanner, the goal nets and the splash screen all need patches to the program. As before, the team colours palette, default kits, default team colours and pitch names are changed too, and the CV option "ALL PITCHES NORMAL" is forced on.
+
+It is BASED on CV 1.40, and the code patches work with that version only.
 
 #### v1.1 Update
 The main reason for this update is to support CV 1.39 by employing a mechanism developed by Steve Camber which enables current and future versions of this package to be updated and based on current and future CV releases in a quick and easy way. When a new CV will be published it will take literally a minute to update the restyle to be based on it, without having to hack into binary.
@@ -33,7 +83,7 @@ Visually, this sucks. Every kit involving some white makes no sense, as everythi
 
 Basically player reskin logic is based on reverting back to somehow colours were managed in Kick Off 1 :) 
 
-#### KITs are modified as follows. Ball gets its color form Team A secondary and keeper details from Team B secondary.
+#### KITs are modified as follows. The ball gets its color from Team A secondary, the goalkeepers get theirs from Team B secondary and Team A primary.
 There are 16 KITs now, the same for Team A and Team B. The numbers follow the KIT DESIGN screen and the diagram below: 1 to 8 in the upper row, 9 to 16 in the lower row.
 1. KICK OFF 1 REV.: Kick Off 1 KIT with reversed colors, secondary on the shirt and primary on the pants
 2. KICK OFF 2: Primary shirt, secondary collar and pants
@@ -52,7 +102,7 @@ There are 16 KITs now, the same for Team A and Team B. The numbers follow the KI
 15. STRIPES MONOCHROME: Black and primary vertical stripes, primary pants
 16. HALF SHIRT: One half secondary and one half black, primary sleeves and pants
 
-GOALKEEPERS: Kick Off 1 sprites with a chequered shirt
+GOALKEEPERS: Kick Off 1 sprites
 
 However these descriptions should not be taken as absolute because a lot of "creativity" was added to designs. Some kit may have a few differcences between Team A and B. Use the following diagram as a reference.
 
@@ -69,7 +119,12 @@ Available colours from which to choose have been updated. Some colours changed a
 
 ---------------------------------------------
 ### BALL
-The original sprite from KO1 is used; no more spots. Old design was much cleaner and made better sense. On a second tought and after betatester's feedback I decided to re-enable the spots but just when the ball is in high in the air. If on ground level, we assume spots are too small to be seen. 
+There are four ball designs. Choose one with the `BALL` button in the KIT DESIGN screen:
++ NO SPOTS: the original sprite from KO1. The old design was much cleaner and made better sense.
++ WITH SPOTS: the KO2 ball, with spots at any height.
++ MIXED MODE V1: the KO1 ball near the ground, the KO2 ball with spots when it is high in the air. At ground level, we assume spots are too small to be seen.
++ MIXED MODE V2: same idea as V1, but with redrawn spots. This is the default ball.
+
 Colours working nicely for ball are canonical white, light grey, yellow, orange and brown (early soccer leather balls).  
 It's technically possible to have a green ball, maybe not a good idea :)
 
@@ -83,17 +138,33 @@ New designs are for visuals only; different behaviours of pitches are unwanted.
 
 All designs were made on a real Amiga with CRT, to ensure the best visual results for the real world. Because you're not using an emulator, right?!!!
 
-#### Normal pitches become: 
+The **Program Disc** has eight pitches, and the **Pitch Disc** has 20.
+
+#### Program Disc: normal pitches become: 
 + Competition Version v1
 + Horizontal Stripes
 + Soggy restyle
 + Player Manager restyle
 
-#### Final Whistle pitches become:
+#### Program Disc: Final Whistle pitches become:
 + Competition Version v2
 + Amiga billboards :)
 + Wembley restyle
 + Competition Version v3
+
+#### Pitch Disc: the eight pitches above, plus:
++ Pitch 13 (from KO2 online)
++ Squares (Player Manager based)
++ Pitch 18 (from KO2 online)
++ Dried (Soggy after a sunny Summer :)
++ Classic restyle
++ Muddy
++ Bright
++ Synturf (blue pitch)
++ Oslo 2026
++ Wornout
++ Vertical Stripes
++ Tidy
 
 
 ![alt text](https://github.com/KONEY/ko2-gfx-restyle-v1-adf-amiga/blob/main/imgs/pitch_tiles.png?raw=true)
