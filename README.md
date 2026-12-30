@@ -30,7 +30,6 @@ A new kit design screen. The **Program Disc** now holds all the kits from v1, v2
 ##### Kits
 
 - All kits have been cleaned up, removing stray pixels and small errors.
-- Goalkeepers now use Team B's secondary colour and Team A's primary colour.
 - The Synturf pitch no longer needs a special kit with blue shadows: the shadow colour is now taken from the current pitch palette.
 
 ##### Previews
@@ -42,6 +41,18 @@ A new kit design screen. The **Program Disc** now holds all the kits from v1, v2
 
 - A new `BALL` button switches between four ball designs: KO1, KO2 and two mixed versions.
 - The scanner has been improved and shows the correct ball colour again.
+
+##### Goalkeepers
+
+- A new `KEEPER` button switches between three goalkeeper kits. The choice is for both teams.
+- **STANDARD** (default): the shirt has the shadow colour of the pitch, usually dark green, and the cuffs have Team B's secondary colour.
+- **KIT COLOURS**: the shirt has Team B's secondary colour and the cuffs have Team A's primary colour.
+- **INVERTED**: a black shirt with lines in Team B's secondary colour and cuffs in Team A's primary colour.
+
+##### Changing them during a match
+
+- Press `ESC`, then `SHIFT + B` for the next ball or `SHIFT + K` for the next goalkeeper kit.
+- The match stays stopped, so you can press them as often as you like. Press `ESC` again to go on.
 
 #### STEREO MODE
 
@@ -83,7 +94,7 @@ Visually, this sucks. Every kit involving some white makes no sense, as everythi
 
 Basically player reskin logic is based on reverting back to somehow colours were managed in Kick Off 1 :) 
 
-#### KITs are modified as follows. The ball gets its color from Team A secondary, the goalkeepers get theirs from Team B secondary and Team A primary.
+#### KITs are modified as follows. The ball gets its color from Team A secondary, the goalkeepers get theirs from Team B secondary and Team A primary when `KEEPER` is set to KIT COLOURS or INVERTED.
 There are 16 KITs now, the same for Team A and Team B. The numbers follow the KIT DESIGN screen and the diagram below: 1 to 8 in the upper row, 9 to 16 in the lower row.
 1. KICK OFF 1 REV.: Kick Off 1 KIT with reversed colors, secondary on the shirt and primary on the pants
 2. KICK OFF 2: Primary shirt, secondary collar and pants
@@ -102,7 +113,7 @@ There are 16 KITs now, the same for Team A and Team B. The numbers follow the KI
 15. STRIPES MONOCHROME: Black and primary vertical stripes, primary pants
 16. HALF SHIRT: One half secondary and one half black, primary sleeves and pants
 
-GOALKEEPERS: Kick Off 1 sprites
+GOALKEEPERS: Kick Off 1 sprites, in three colour versions. Choose one with the `KEEPER` button in the KIT DESIGN screen.
 
 However these descriptions should not be taken as absolute because a lot of "creativity" was added to designs. Some kit may have a few differcences between Team A and B. Use the following diagram as a reference.
 
