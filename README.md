@@ -52,6 +52,7 @@ A new kit design screen. The **Program Disc** now holds all the kits from v1, v2
 ##### Changing them during a match
 
 - Press `ESC`, then `SHIFT + B` for the next ball or `SHIFT + K` for the next goalkeeper kit.
+- `SHIFT + RIGHT` or `LEFT` chooses a kit colour (Team A primary, Team A secondary, Team B primary, Team B secondary); it blinks. `SHIFT + UP` or `DOWN` changes it.
 - The match stays stopped, so you can press them as often as you like. Press `ESC` again to go on.
 
 #### STEREO MODE
