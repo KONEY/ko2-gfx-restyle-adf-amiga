@@ -19,7 +19,7 @@ A new screen for loading pitches. All the pitches from v1, v2 and v3 are now on 
 - Set PITCH to `RANDOM` in the usual OPTIONS screen to play on a random pitch from the Pitch Disc.
 - While PITCH is set to `RANDOM`, use the OTHER PITCH screen to choose which pitches to leave out of the random selection.
 - All pitches have been reworked and fixed.
-- The **goal nets** look better, with fixes to their shape and colour.
+- The **goal nets** look better, with fixes to their shape and colour. They now correctly cover the entire goal area.
 
 > A World Cup Pitch Disc, with pitches from the World Cups, will probably follow.
 
