@@ -62,6 +62,7 @@ Team A is on the **left**, Team B is on the **right**.
 - **Ball:** when a player touches the ball, the sound comes from the left for Team A and from the right for Team B.
 - **Goal:** when a team scores, the cheer comes from that team's side.
 - **Own goal:** you hear a disappointed crowd on the side of the team that scored it.
+- **Match won:** the winners' side celebrates with a chant and fast drums, also after a golden goal or a penalty shoot-out. The result screen waits until the chant is over. To skip it, press `ESC`, then `RETURN`.
 - **Corners and free kicks:** the chants come from the side of the team taking the kick.
 - **Penalty:** there is a new chant, also from the side of the team taking the kick.
 - **Throw-in:** the whistle comes from the side where the ball went out.
