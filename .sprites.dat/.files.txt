@@ -30,4 +30,4 @@ style6b.iff
 keeper.iff
 # KO1_KEEPER_GREEN
 ball.iff
-# KO2_BALL_SHADED
+# KO2_BALL

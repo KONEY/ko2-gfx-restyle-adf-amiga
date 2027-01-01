@@ -134,9 +134,9 @@ Available colours from which to choose have been updated. Some colours changed a
 ### BALL
 There are four ball designs. Choose one with the `BALL` button in the KIT DESIGN screen:
 + NO SPOTS: the original sprite from KO1. The old design was much cleaner and made better sense.
-+ WITH SPOTS: the KO2 ball, with spots at any height.
++ WITH SPOTS: the KO2 ball, with spots at any height. This is the default ball.
 + MIXED MODE V1: the KO1 ball near the ground, the KO2 ball with spots when it is high in the air. At ground level, we assume spots are too small to be seen.
-+ MIXED MODE V2: same idea as V1, but with redrawn spots. This is the default ball.
++ MIXED MODE V2: same idea as V1, but with redrawn spots.
 
 Colours working nicely for ball are canonical white, light grey, yellow, orange and brown (early soccer leather balls).  
 It's technically possible to have a green ball, maybe not a good idea :)
